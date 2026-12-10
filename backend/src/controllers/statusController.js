@@ -46,7 +46,7 @@ const jobStatus = async(req,res) => {
             res.status(404).json({message:'job not found'});
             return;
         }
-
+                              
         res.status(200).json({
             status: doc.status,
             totalChunks: doc.totalChunks

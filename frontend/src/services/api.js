@@ -1,7 +1,8 @@
 import axios from 'axios'
 
-const BASE_URL = 'https://askpdf-iy6y.onrender.com/api';
+// const BASE_URL = 'https://askpdf-iy6y.onrender.com/api';
 
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://askpdf-iy6y.onrender.com/api';
 const uploadPDF = async (file) => {
     const formData = new FormData();
     formData.append('pdf',file);
