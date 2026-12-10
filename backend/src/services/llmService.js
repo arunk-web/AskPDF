@@ -27,7 +27,8 @@ const getAnswerStream = async (documentId,userQuery,res) => {
         }
         res.end();
     } catch (error){
-        res.write("I don't know based on the document.")
+        console.error('getAnswerStream ERROR:', error);
+        res.write("I don't know based on the document.");
         res.end();
     }
 }
