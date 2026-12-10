@@ -19,7 +19,7 @@ const chatStreamWithDocument = async (req,res) => {
     }
 }
 
-const chatwithDocument = async () => {
+const chatwithDocument = async (req, res) => {
     try{
         const {documentId , question} = req.body;
         const answer = await getAnswer(documentId,question);
